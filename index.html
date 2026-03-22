@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OptiSmile | Premium Dental Care</title>
+    <meta name="description" content="Premium dental clinic offering expert care, yearly subscriptions, and a modern internship program. Book your appointment today.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">opti<span>Smile</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#internship">Internship</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#appointments" class="btn btn-primary btn-sm">Book Appointment</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg" style="background-image: url('assets/images/hero.png');">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="reveal">Experience Premium<br>Dental Care</h1>
+            <p class="reveal delay-1">State-of-the-art facilities with a gentle touch. Your perfect smile starts here.</p>
+            <div class="hero-actions reveal delay-2">
+                <a href="#appointments" class="btn btn-primary btn-lg">Book Now</a>
+                <a href="#about" class="btn btn-outline-light btn-lg">Meet Our Doctor</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container about-container">
+            <div class="about-image reveal-left">
+                <img src="assets/images/dentist.png" alt="Dr. Professional Dentist">
+                <div class="experience-badge glass-panel">
+                    <span class="number">15+</span>
+                    <span class="text">Years<br>Experience</span>
+                </div>
+            </div>
+            <div class="about-text reveal-right">
+                <h2 class="section-title">Expert Care You Can Trust</h2>
+                <p>Welcome to OptiSmile. Our head dentist is dedicated to providing the highest quality of dental care in a comfortable and relaxing environment.</p>
+                <ul class="features-list">
+                    <li>
+                        <div class="icon-box">✓</div>
+                        <span>Advanced Dental Technology</span>
+                    </li>
+                    <li>
+                        <div class="icon-box">✓</div>
+                        <span>Pain-Free Treatments</span>
+                    </li>
+                    <li>
+                        <div class="icon-box">✓</div>
+                        <span>Compassionate Patient Care</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Subscriptions -->
+    <section id="services" class="services section-padding bg-light">
+        <div class="container">
+            <div class="text-center reveal max-w-lg mx-auto mb-5">
+                <h2 class="section-title">Our Premium Packages</h2>
+                <p class="section-subtitle">Invest in your dental health with our exclusive plans tailored for lasting results.</p>
+            </div>
+            
+            <div class="pricing-cards">
+                <!-- Standard Service -->
+                <div class="card pricing-card reveal delay-1">
+                    <h3>Standard Visit</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">150</span>
+                        <span class="period">/visit</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li>Comprehensive checkup</li>
+                        <li>Basic cleaning</li>
+                        <li>X-Rays if needed</li>
+                    </ul>
+                    <a href="#appointments" class="btn btn-outline w-100">Book Single Visit</a>
+                </div>
+                
+                <!-- Yearly Subscription -->
+                <div class="card pricing-card popular shadow-lg reveal delay-2">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Yearly Subscription</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">799</span>
+                        <span class="period">/year</span>
+                    </div>
+                    <p class="plan-desc">For complete peace of mind. Includes 6 premium visits.</p>
+                    <ul class="plan-features">
+                        <li><strong>6 Comprehensive Visits</strong></li>
+                        <li>Advanced deep cleaning</li>
+                        <li>Free teeth whitening session</li>
+                        <li>Priority booking</li>
+                        <li>24/7 Emergency support</li>
+                    </ul>
+                    <a href="#appointments" class="btn btn-primary w-100">Subscribe Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Internship Section -->
+    <section id="internship" class="internship section-padding">
+        <div class="container internship-container">
+            <div class="internship-text reveal-left">
+                <h2 class="section-title">Dental Internship Program</h2>
+                <p>Kickstart your career with hands-on experience at one of the city's most advanced dental clinics. Learn directly from top professionals.</p>
+                <div class="internship-highlights">
+                    <div class="highlight">
+                        <h4>Clinical Observation</h4>
+                        <p>Shadow our experts during real procedures.</p>
+                    </div>
+                    <div class="highlight">
+                        <h4>Modern Techniques</h4>
+                        <p>Get trained on the latest dental tech.</p>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary mt-3">Apply Now</a>
+            </div>
+            <div class="internship-image reveal-right">
+                <img src="assets/images/internship.png" alt="Dental students observing">
+                <div class="img-decorative-box"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointments Form -->
+    <section id="appointments" class="appointments section-padding bg-light relative">
+        <div class="bg-shape-1"></div>
+        <div class="container container-sm reveal z-10 relative">
+            <div class="card appointment-card glass-panel-heavy shadow-2xl">
+                <div class="text-center mb-4">
+                    <h2 class="section-title">Book an Appointment</h2>
+                    <p>Schedule your visit or subscribe to our yearly plan.</p>
+                </div>
+                <form id="booking-form" class="modern-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group half-width">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="(555) 123-4567" required>
+                        </div>
+                        <div class="form-group half-width">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Type</label>
+                        <select id="service" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="single">Single Visit</option>
+                            <option value="subscription">Yearly Subscription (6 Visits)</option>
+                            <option value="consultation">Free Consultation</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block submit-btn">
+                        <span class="btn-text">Confirm Booking</span>
+                        <div class="spinner hidden"></div>
+                    </button>
+                    <div id="form-message" class="form-message hidden">
+                        ✓ Booking successful! We will contact you shortly to confirm your time.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo logo-light">opti<span>Smile</span></a>
+                <p>Premium dental care tailored for your perfect smile.</p>
+                <div class="social-links">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">LN</a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>123 Premium Dental Blvd,<br>New York, NY 10001</p>
+                <p><strong>Phone:</strong> <a href="tel:+15551234567">(555) 123-4567</a></p>
+                <p><strong>Email:</strong> <a href="mailto:hello@optismile.com">hello@optismile.com</a></p>
+            </div>
+            <div class="footer-hours">
+                <h3>Working Hours</h3>
+                <ul>
+                    <li><span>Mon - Fri:</span> 8:00 AM - 6:00 PM</li>
+                    <li><span>Saturday:</span> 9:00 AM - 2:00 PM</li>
+                    <li><span class="closed-day">Sunday:</span> <span class="closed-day">Closed</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 OptiSmile Clinic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
